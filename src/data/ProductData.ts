@@ -1,3 +1,3 @@
 import { Product } from "../models/ProductModel.js";
 
-export const products: Product[] = [];
+export const createProducts: Product[] = [];
